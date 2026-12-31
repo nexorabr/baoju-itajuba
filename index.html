@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Bãoju Café e Livros | Itajubá</title>
+<meta name="description" content="Café da manhã, massas e cafés num lugar com livros, no Centro de Itajubá.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#17302f;--noite2:#1f4140;--creme:#f6eddc;--papel:#fbf5e8;--terra:#b9603f;--mostarda:#e4a82c;--tx:#2a2118}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Schibsted Grotesk',sans-serif;background:var(--papel);color:var(--tx);line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Newsreader',serif;line-height:1.05;font-weight:700}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+.rot{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--terra);margin-bottom:14px}
+.esc .rot{color:var(--mostarda)}
+.esc{background:var(--noite);color:var(--creme)}
+.btn{display:inline-block;padding:15px 26px;font-weight:700;text-decoration:none;border-radius:4px;background:var(--mostarda);color:#2a1a08;font-size:16px}
+.btn.o{background:transparent;color:var(--creme);border:2px solid var(--creme)}
+/* topo */
+.topo{background:var(--noite);color:var(--creme);padding:0}
+.topo .foto{aspect-ratio:4/3;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px 22px 56px}
+.topo h1{font-size:clamp(42px,11vw,76px);margin-bottom:18px}
+.topo h1 em{color:var(--mostarda);font-weight:500}
+.topo p{max-width:520px;margin-bottom:26px;font-size:18px}
+.topo .bt{display:flex;gap:12px;flex-wrap:wrap}
+.nota{display:inline-block;margin-top:26px;font-size:14px;opacity:.85;border-top:1px solid #ffffff33;padding-top:14px}
+@media(min-width:860px){.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:640px}.topo .foto{order:2;aspect-ratio:auto}.topo .tx{align-self:center;padding:60px 56px}}
+/* faixa */
+.faixa{background:var(--mostarda);color:#2a1a08;padding:16px 0;font-weight:700;text-align:center;font-size:15px}
+/* vitrine */
+.vit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}
+.it{background:#fff;border-radius:4px;overflow:hidden;box-shadow:0 1px 0 #00000014;display:flex;flex-direction:column;min-width:0}
+.it .pic{aspect-ratio:4/5;overflow:hidden}.it .pic img{width:100%;height:100%;object-fit:cover}
+.it div.c{padding:14px 14px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.it h3{font-size:22px}.it p{font-size:14px;opacity:.8}
+.it a{margin-top:auto;padding-top:8px;color:var(--terra);font-weight:700;text-decoration:none;font-size:14px}
+.it.g{grid-column:1/-1}.it.g .pic{aspect-ratio:16/10}
+@media(min-width:860px){.vit{grid-template-columns:repeat(6,minmax(0,1fr))}.it{grid-column:span 2}.it.g{grid-column:span 4}.it.g .pic{aspect-ratio:auto;flex:1}.it.g{flex-direction:row}.it.g .c{width:42%;flex:none;justify-content:center}.it.g .pic{aspect-ratio:auto;min-height:300px}}
+/* frase */
+.frase{padding:100px 0}
+.frase p{font-family:'Newsreader',serif;font-size:clamp(30px,7vw,60px);line-height:1.12;font-weight:500;max-width:900px}
+/* casa */
+.casa .g2{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.casa img{width:100%;border-radius:4px}
+.casa h2{font-size:clamp(34px,8vw,52px);margin-bottom:16px}
+.casa p{margin-bottom:14px;max-width:520px}
+@media(min-width:860px){.casa .g2{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:center}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:28px}
+.gal .pic{overflow:hidden;border-radius:3px;aspect-ratio:1}.gal img{width:100%;height:100%;object-fit:cover}
+.gal .l{grid-column:1/-1;aspect-ratio:16/9}
+@media(min-width:860px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .l{grid-column:span 2}}
+/* depoimentos */
+.dep{display:grid;gap:18px;margin-top:30px}
+.dep blockquote{background:var(--noite2);padding:26px 24px;border-left:4px solid var(--mostarda);font-size:17px;white-space:pre-line}
+.dep cite{display:block;margin-top:14px;font-style:normal;font-size:13px;color:var(--mostarda);font-weight:700;letter-spacing:.04em}
+@media(min-width:860px){.dep{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* pedido */
+.ped{max-width:620px}
+.ped h2,.duv h2,.hor h2,.vitt h2,.gt h2,.dd h2{font-size:clamp(34px,8vw,52px)}
+form fieldset{border:0;padding:0;margin:22px 0}
+form legend{font-weight:700;margin-bottom:12px;color:var(--creme)}form label[for=det]{color:var(--creme)}
+form fieldset{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+form legend{grid-column:1/-1}
+form label:has(input[type=checkbox]){display:flex;gap:10px;align-items:center;padding:13px 14px;background:#fff;border:2px solid #e4d8c0;border-radius:4px;cursor:pointer;font-weight:500;color:var(--tx)}
+form label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--creme);border-color:var(--noite)}
+form label:has(:focus-visible){outline:3px solid var(--mostarda)}
+form input[type=text]{width:100%;padding:14px;border:2px solid #e4d8c0;border-radius:4px;font:inherit;margin-top:8px;background:#fff}
+form [data-msg]{margin:18px 0;padding:14px;background:#efe3c9;border-radius:4px;font-size:15px}
+/* dúvidas */
+details{border-bottom:1px solid #d9ccb0;padding:18px 0}
+summary{cursor:pointer;font-weight:700;font-size:18px}
+details p{margin-top:10px;max-width:640px}
+/* horário */
+.hor .g2{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.hor table{border-collapse:collapse;width:100%;max-width:440px}
+.hor td{padding:11px 0;border-bottom:1px solid #ffffff26}.hor td:last-child{text-align:right;color:var(--mostarda);font-weight:700}
+.hor address{font-style:normal;font-size:19px;margin:12px 0 22px}
+@media(min-width:860px){.hor .g2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:#10201f;color:#cdbfa5;padding:30px 22px 110px;font-size:13px;text-align:center}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .35s;text-align:center;box-shadow:0 6px 20px #0006}
+.fixo.v{transform:none}
+@media(min-width:860px){.fixo{left:auto;width:260px}}
+</style></head><body>
+<header class="topo">
+ <div class="foto" data-entra="foto"><div class="pic"><img src="img/abacate.jpg" alt="Torrada com abacate e chá gelado" width="1200" height="675"></div></div>
+ <div class="tx">
+  <p class="rot" data-abre="0" style="color:var(--mostarda);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700">Café e livros · Centro de Itajubá</p>
+  <h1 data-abre="1">Café da manhã com <em>calma</em> e um livro por perto.</h1>
+  <p data-abre="2">Torrada com abacate, café da manhã, massa e latte, numa casa que também tem livros nas prateleiras.</p>
+  <div class="bt" data-abre="3" data-cta-topo><a class="btn" data-btn href="#pedido">Montar meu pedido</a><a class="btn o" data-btn href="#cardapio">Ver o que tem</a></div>
+  <span class="nota" data-abre="4">Nota 4,9 no Google · 81 avaliações</span>
+ </div>
+</header>
+<div class="faixa">Aberto de domingo a domingo · domingo até as 16h</div>
+
+<section id="cardapio" class="vitt"><div class="w">
+ <p class="rot">Para pedir</p><h2>O que a casa serve</h2>
+ <div class="vit">
+  <article class="it g"><div class="pic"><img src="img/abacate2.jpg" alt="Torrada com abacate" loading="lazy" width="1050" height="552"></div><div class="c"><h3>Torrada com abacate</h3><p>Para começar o dia leve, com um chá gelado do lado.</p><a data-btn href="#pedido" data-item="Torrada com abacate">Pedir esta</a></div></article>
+  <article class="it"><div class="pic"><img src="img/manha.jpg" alt="Café da manhã" loading="lazy" width="900" height="1200"></div><div class="c"><h3>Café da manhã</h3><p>Pratos salgados e café quentinho para dividir a mesa.</p><a data-btn href="#pedido">Pedir este</a></div></article>
+  <article class="it"><div class="pic"><img src="img/massa.jpg" alt="Prato de massa" loading="lazy" width="900" height="1200"></div><div class="c"><h3>Massa</h3><p>Para quando o almoço pede um prato quente e cremoso.</p><a data-btn href="#pedido">Pedir esta</a></div></article>
+  <article class="it"><div class="pic"><img src="img/latte1.jpg" alt="Latte" loading="lazy" width="387" height="581"></div><div class="c"><h3>Latte</h3><p>Cremoso, na xícara, para a pausa da tarde.</p><a data-btn href="#pedido">Pedir este</a></div></article>
+  <article class="it"><div class="pic"><img src="img/latte2.jpg" alt="Café com arte na espuma" loading="lazy" width="355" height="581"></div><div class="c"><h3>Cafés</h3><p>Do expresso ao capuccino, feitos na hora.</p><a data-btn href="#pedido">Pedir este</a></div></article>
+ </div>
+ <p style="margin-top:22px;font-size:14px;opacity:.75">Os valores a gente passa na conversa.</p>
+</div></section>
+
+<section class="esc frase"><div class="w"><p data-palavras>Um lugar de paz, para ir com os amigos, tomar um bom café da manhã e ler um bom livro.</p></div></section>
+
+<section class="casa"><div class="w g2">
+ <div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada do Bãoju Café e Livros à noite" loading="lazy" width="646" height="860"></div></div>
+ <div><p class="rot">A casa</p><h2>Café e livros, no mesmo balcão</h2>
+ <p>No Centro de Itajubá, o Bãoju tem a vitrine cheia de livros e uma mesa esperando por você.</p>
+ <p>Quem passa fala do ambiente simples e agradável, do atendimento atencioso e de um lugar familiar, para todas as idades.</p>
+ <p>R. Francisco Masseli, 613 · Centro</p>
+ <a class="btn" data-btn href="#horario" style="margin-top:10px">Ver horário e endereço</a></div>
+</div></section>
+
+<section class="gt esc"><div class="w"><p class="rot">Da mesa</p><h2>Direto da cozinha</h2>
+ <div class="gal">
+  <div class="pic l"><img src="img/manha2.jpg" alt="Pratos do café da manhã com café" loading="lazy" width="1200" height="758"></div>
+  <div class="pic"><img src="img/massa2.jpg" alt="Massa com queijo ralado" loading="lazy" width="1190" height="1120"></div>
+  <div class="pic"><img src="img/latte.jpg" alt="Dois cafés com leite" loading="lazy" width="645" height="645"></div>
+  <div class="pic"><img src="img/manha3.jpg" alt="Prato e xícara de café" loading="lazy" width="1200" height="710"></div>
+  <div class="pic"><img src="img/vitrine-livros.jpg" alt="Estante de livros da casa" loading="lazy" width="517" height="344"></div>
+ </div></div></section>
+
+<section class="dd"><div class="w"><p class="rot">Quem foi</p><h2>Quem deu 5 estrelas</h2>
+ <div class="dep" style="margin-top:30px">
+  <blockquote style="background:#fff;border-color:var(--terra)">Gostei muito do lugar! O Espaço é simples e agradável, a comida é muito boa (no sabor e na aparência) e não demora para chegar. Os funcionários são simpáticos. Recomendo!
+Servem almoço também, mas ainda não experimentei.<cite style="color:var(--terra)">Nathalia C. · no Google</cite></blockquote>
+  <blockquote style="background:#fff;border-color:var(--terra)">Um ótimo lugar pra tomar um bom café da manhã,levar os amigos e ate lê um bom livro.
+Atendimento com excelencia, o dono é mó gente boa e quem trabalha tbm.
+Lugar para todos os tipos e pessoas e idades.
+Lugar de paz e familiar<cite style="color:var(--terra)">Samuel F. · no Google</cite></blockquote>
+  <blockquote style="background:#fff;border-color:var(--terra)">Comida boa demais! Preços ok. Ambiente gostoso e atendimento muito bom.<cite style="color:var(--terra)">Letícia R. · no Google</cite></blockquote>
+ </div></div></section>
+
+<section class="esc" id="pedido"><div class="w ped"><p class="rot">Pedido</p><h2>Monte o seu pedido</h2>
+<form data-pedido="5535998078227" data-oi="Oi, Bãoju! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+ <fieldset><legend>O que vai hoje?</legend>
+  <label><input type="checkbox" value="torrada com abacate">Torrada com abacate</label>
+  <label><input type="checkbox" value="café da manhã">Café da manhã</label>
+  <label><input type="checkbox" value="massa">Massa</label>
+  <label><input type="checkbox" value="latte">Latte</label>
+  <label><input type="checkbox" value="café">Café</label>
+ </fieldset>
+ <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+ <p data-msg aria-live="polite" style="color:#2a2118">Oi, Bãoju! Vim pelo site e quero fazer um pedido.</p>
+ <a class="btn" data-btn data-envia href="https://wa.me/5535998078227" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+</form></div></section>
+
+<section class="duv"><div class="w ped"><p class="rot">Dúvidas</p><h2>Perguntas comuns</h2>
+ <div style="margin-top:24px">
+ <details><summary>Como faço o pedido?</summary><p>Marque o que quer na seção acima e envie pelo WhatsApp. A mensagem já vai pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa. Pergunte no WhatsApp.</p></details>
+ <details><summary>Vocês abrem no domingo?</summary><p>Sim, aos domingos das 9h às 16h. De segunda a sábado, das 9h às 20h.</p></details>
+ <details><summary>Onde fica?</summary><p>R. Francisco Masseli, 613, Centro, Itajubá.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Servem almoço?</summary><p>Quem já foi comenta que sim. Pergunte no WhatsApp o que tem hoje.</p></details>
+ </div></div></section>
+
+<section class="esc hor" id="horario"><div class="w g2">
+ <div><p class="rot">Horário</p><h2>Quando passar por aqui</h2><br>
+ <table><tr><td>Segunda a sábado</td><td>9h às 20h</td></tr><tr><td>Domingo</td><td>9h às 16h</td></tr></table></div>
+ <div><p class="rot">Endereço</p><address>R. Francisco Masseli, 613<br>Centro, Itajubá - MG<br>37500-058</address>
+ <a class="btn" data-btn href="https://wa.me/5535998078227" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+</div></section>
+<footer>Bãoju Café e Livros · Itajubá, MG</footer>
+<a class="btn fixo" data-btn href="https://wa.me/5535998078227?text=Oi%2C%20B%C3%A3oju!%20Vim%20pelo%20site." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.querySelector('.fixo').classList.toggle('v',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
